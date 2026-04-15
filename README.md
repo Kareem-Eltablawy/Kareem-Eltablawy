@@ -1,5 +1,5 @@
 # 💫 Overview:
-I am a systems-oriented game and software engineer specializing in C/C++, Unreal Engine 4/5, Unity (C#), and .NET development, with a strong focus on performance, clean architecture, and scalable gameplay systems. <br>My work centers on building robust core mechanics, AI NPCs behaviors, optimized systems, and data-driven architectures, translating complex technical requirements into maintainable, production-ready solutions. I value disciplined engineering practices, continuous learning, and collaborative development in both game and systems programming environments.
+I am a systems-oriented game and software engineer specializing in C/C++, Unreal Engine 5, Unity (C#), and .NET development, with a strong focus on performance, clean architecture, and scalable gameplay systems. <br>My work centers on building robust core mechanics, AI NPCs behaviors, optimized systems, and data-driven architectures, translating complex technical requirements into maintainable, production-ready solutions. I value disciplined engineering practices, continuous learning, and collaborative development in both game and systems programming environments.
 
 
 ## 🌐 Socials:
