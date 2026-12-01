@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0F22,50:C8283F,100:F4C752&height=190&section=header&text=Kareem%20Eltablawy&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20Unreal%20Engine%20%26%20Unity%20Game%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Kareem Eltablawy banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A16,50:C8283F,100:7A0F22&height=220&section=header&text=Kareem%20Eltablawy&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20Unreal%20Engine%20%26%20Unity%20Game%20Developer&descSize=17&descColor=FFE0A0&descAlignY=58&animation=fadeIn" width="100%" alt="Kareem Eltablawy banner"/>
 
-<a href="https://github.com/Kareem-Eltablawy"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=FF8797&center=true&vCenter=true&width=780&height=34&lines=UE5+C%2B%2B+%C2%B7+Unity+C%23+%C2%B7+Gameplay+%26+AI+%C2%B7+Animation+%C2%B7+Performance;Event-driven+%C2%B7+Data-driven+%C2%B7+Zero-Tick+architecture;Building+Project+Moon+%E2%80%94+an+open-world+fantasy+action+game" alt="Typing SVG"/></a>
+<a href="https://github.com/Kareem-Eltablawy"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=C8283F&center=true&vCenter=true&width=780&height=34&lines=UE5+C%2B%2B+%C2%B7+Unity+C%23+%C2%B7+Gameplay+%26+AI+%C2%B7+Animation+%C2%B7+Performance;Event-driven+%C2%B7+Data-driven+%C2%B7+Zero-Tick+architecture;Building+Project+Moon+%E2%80%94+an+open-world+fantasy+action+game" alt="Typing SVG"/></a>
 
 <br/>
 
@@ -10,34 +10,32 @@
 [![Email](https://img.shields.io/badge/Email-7A0F22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kareem.rafat.eltablawy@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-C8283F?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201557779691)
 [![itch.io](https://img.shields.io/badge/itch.io-7A0F22?style=for-the-badge&logo=itchdotio&logoColor=white)](https://emerald-space.itch.io/red-dunes-market)
-[![YouTube](https://img.shields.io/badge/YouTube-C8283F?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/i_OfspyGY0I)
+[![GitHub](https://img.shields.io/badge/GitHub-C8283F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kareem-Eltablawy)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=OVERVIEW&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="Overview"/>
 
-# 💫 Overview
-
-I am a systems-oriented game and software engineer specializing in **C/C++, Unreal Engine 5, Unity (C#)** and **.NET**, with a strong focus on performance, clean architecture, and scalable gameplay systems. Founder of **Strawberries Studios**, currently developing **Project Moon**, an open-world fantasy action game in Unreal Engine 5 C++.
+💫 I am a systems-oriented game and software engineer specializing in **C/C++, Unreal Engine 5, Unity (C#)** and **.NET**, with a strong focus on performance, clean architecture, and scalable gameplay systems. Founder of **Strawberries Studios**, currently developing **Project Moon**, an open-world fantasy action game in Unreal Engine 5 C++.
 
 My work centers on **event-driven, data-driven systems**: pooling, pre-baked schedules and scenarios, and lightweight runtime selection from Data Assets, so NPC behavior and combat feel fluid with minimal CPU cost. I build robust core mechanics, AI NPC behaviors and optimized systems, translating complex technical requirements into maintainable, production-ready solutions.
 
 🎮 Released **11 games** and **13 prototypes** on PC and mobile &nbsp;·&nbsp; 🌹 Aiming for **senior engine and gameplay engineering**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-# 🛠 Technical Architecture
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=TECHNICAL%20ARCHITECTURE&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="Technical Architecture"/>
 
 <table>
 <tr>
 <th width="50%" align="left">
 
-🔴 Unreal Engine 5 — Native C++ Systems
+![Unreal Engine 5](https://img.shields.io/badge/UNREAL_ENGINE_5-Native_C%2B%2B_Systems-C8283F?style=for-the-badge&logo=unrealengine&logoColor=white&labelColor=7A0F22)
 
 </th>
 <th width="50%" align="left">
 
-🔷 Unity — C# Systems Architecture
+![Unity](https://img.shields.io/badge/UNITY-C%23_Systems_Architecture-C8283F?style=for-the-badge&logo=unity&logoColor=white&labelColor=7A0F22)
 
 </th>
 </tr>
@@ -77,9 +75,9 @@ My work centers on **event-driven, data-driven systems**: pooling, pre-baked sch
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-# 🧰 Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=SKILLS&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="Skills"/>
 
 <table>
 <tr>
@@ -148,9 +146,9 @@ My work centers on **event-driven, data-driven systems**: pooling, pre-baked sch
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-# 🎯 Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=PROJECTS&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="Projects"/>
 
 <table>
 <tr>
@@ -175,7 +173,7 @@ Open-world fantasy action game with multiple enemy types, companions and a MetaH
 
 ![UE5 C++](https://img.shields.io/badge/UE5_C%2B%2B-C8283F?style=flat-square&logo=unrealengine&logoColor=white) ![Python](https://img.shields.io/badge/Python_Automation-7A0F22?style=flat-square&logo=python&logoColor=white) ![No Tick](https://img.shields.io/badge/Event--Driven_%C2%B7_No_Tick-7A0F22?style=flat-square)
 
-🎥 [Video](https://youtu.be/i_OfspyGY0I) &nbsp;·&nbsp; 📦 [Game project](https://drive.google.com/drive/folders/1I6rItRXj6WNn_TH0dCnVu0_p1QF1JZYo)
+📦 [Game project](https://drive.google.com/drive/folders/1I6rItRXj6WNn_TH0dCnVu0_p1QF1JZYo)
 
 </td>
 </tr>
@@ -189,7 +187,7 @@ First-person 3D market-management game in a sci-fi colony near Mars. Order stock
 
 ![Unity](https://img.shields.io/badge/Unity-C8283F?style=flat-square&logo=unity&logoColor=white) ![FSM](https://img.shields.io/badge/Single_Scalable_FSM-7A0F22?style=flat-square) ![Crowd](https://img.shields.io/badge/Crowd_%26_NPC_Systems-7A0F22?style=flat-square)
 
-🕹️ [itch.io](https://emerald-space.itch.io/red-dunes-market) &nbsp;·&nbsp; 🎥 [Video](https://youtu.be/GyXuOagUkaE?si=fn-Z3w_DX5PLThBr)
+🕹️ [Play on itch.io](https://emerald-space.itch.io/red-dunes-market)
 
 </td>
 <td valign="top">
@@ -239,9 +237,9 @@ Built two Unity games for the first edition of Egypt's national creativity and i
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-# 🎓 Education · 🌍 Languages · 🤝 Soft Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=EDUCATION%20%C2%B7%20LANGUAGES%20%C2%B7%20SOFT%20SKILLS&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="Education, Languages, Soft Skills"/>
 
 <table>
 <tr>
@@ -255,7 +253,7 @@ Software Engineering track, taught fully in English
 <td width="33%" valign="top">
 
 **🌍 Languages**
-🇪🇬 Arabic — mother tongue
+🇪🇬 Arabic — native language
 🇬🇧 English — C1 / B2
 🇫🇷 French — A1
 
@@ -269,25 +267,25 @@ Problem solving · Attention to detail · Adaptability · Project management · 
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,100:C8283F&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-# 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7A0F22,50:C8283F,100:7A0F22&height=54&section=header&text=GITHUB%20STATS&fontSize=22&fontColor=FFE0A0&fontAlign=7&fontAlignY=50" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=Kareem-Eltablawy&theme=rose&hide_border=false&include_all_commits=false&count_private=false&show_icons=true" alt="GitHub stats"/></td>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kareem-Eltablawy&theme=rose&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages"/></td>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=Kareem-Eltablawy&show_icons=true&hide_border=false&include_all_commits=false&count_private=false&bg_color=7A0F22&title_color=F4C752&text_color=FFE0E4&icon_color=FF8797&border_color=C8283F" alt="GitHub stats"/></td>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kareem-Eltablawy&layout=compact&hide_border=false&bg_color=7A0F22&title_color=F4C752&text_color=FFE0E4&border_color=C8283F" alt="Top languages"/></td>
 </tr>
 </table>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=Kareem-Eltablawy&theme=rose&hide_border=false" alt="GitHub streak"/>
+<img src="https://nirzak-streak-stats.vercel.app/?user=Kareem-Eltablawy&hide_border=false&background=7A0F22&border=C8283F&ring=F4C752&fire=FF8797&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F4C752&sideLabels=FFE0E4&dates=FFB3BE" alt="GitHub streak"/>
 
 <br/><br/>
 
 [![Visitors](https://visitcount.itsvg.in/api?id=Kareem-Eltablawy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4C752,50:C8283F,100:7A0F22&height=110&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0F22,50:C8283F,100:4A0A16&height=120&section=footer" width="100%" alt=""/>
 
 </div>
