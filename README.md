@@ -277,10 +277,6 @@ Problem solving · Attention to detail · Adaptability · Project management · 
 
 <img src="https://streak-stats.demolab.com/?user=Kareem-Eltablawy&hide_border=false&background=8B1A2B&border=C8283F&ring=FFFFFF&fire=FFE0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFF3D6&sideLabels=FFFFFF&dates=FFF3D6" alt="GitHub streak"/>
 
-<br/><br/>
-
-[![Followers](https://img.shields.io/github/followers/Kareem-Eltablawy?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=8B1A2B&labelColor=5A0A18)](https://github.com/Kareem-Eltablawy?tab=followers)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0F22,50:C8283F,100:8B1A2B&height=120&section=footer" width="100%" alt=""/>
 
 </div>
