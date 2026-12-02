@@ -275,18 +275,11 @@ Problem solving · Attention to detail · Adaptability · Project management · 
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><img src="https://YOUR-DOMAIN.vercel.app/api?username=Kareem-Eltablawy&show_icons=true&hide_border=false&include_all_commits=false&count_private=false&bg_color=8B1A2B&title_color=FFF3D6&text_color=FFFFFF&icon_color=FFE0A0&border_color=C8283F" alt="GitHub stats"/></td>
-<td align="center"><img src="https://YOUR-DOMAIN.vercel.app/api/top-langs/?username=Kareem-Eltablawy&layout=compact&hide_border=false&bg_color=8B1A2B&title_color=FFF3D6&text_color=FFFFFF&border_color=C8283F" alt="Top languages"/></td>
-</tr>
-</table>
-
 <img src="https://streak-stats.demolab.com/?user=Kareem-Eltablawy&hide_border=false&background=8B1A2B&border=C8283F&ring=FFFFFF&fire=FFE0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFF3D6&sideLabels=FFFFFF&dates=FFF3D6" alt="GitHub streak"/>
 
 <br/><br/>
 
-[![Visitors](https://komarev.com/ghpvc/?username=Kareem-Eltablawy&color=8B1A2B&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Kareem-Eltablawy)
+[![Followers](https://img.shields.io/github/followers/Kareem-Eltablawy?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=8B1A2B&labelColor=5A0A18)](https://github.com/Kareem-Eltablawy?tab=followers)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0F22,50:C8283F,100:8B1A2B&height=120&section=footer" width="100%" alt=""/>
 
