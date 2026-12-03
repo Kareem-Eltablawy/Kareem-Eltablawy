@@ -139,6 +139,14 @@ My work centers on **event-driven, data-driven systems**: pooling, pre-baked sch
 </td>
 </tr>
 <tr>
+<td valign="top"><b>📣 Soft Skills & Communication</b></td>
+<td>
+
+![Social Media Marketing](https://img.shields.io/badge/Social_Media_Marketing-D4912A?style=flat-square) ![Mentoring Students](https://img.shields.io/badge/Mentoring_Students-D4912A?style=flat-square) ![Presenting](https://img.shields.io/badge/Presenting-D4912A?style=flat-square) ![Storytelling](https://img.shields.io/badge/Storytelling_%26_Script_Writing-8B1A2B?style=flat-square) ![Speech Writing](https://img.shields.io/badge/Speech_Writing-8B1A2B?style=flat-square) ![Event Management](https://img.shields.io/badge/Event_Management-8B1A2B?style=flat-square) ![Event Regulations](https://img.shields.io/badge/Event_Regulations-A82A3D?style=flat-square) ![Report Writing](https://img.shields.io/badge/Report_Writing-A82A3D?style=flat-square) ![Task Planning](https://img.shields.io/badge/Reliable_Task_Planning-A82A3D?style=flat-square) ![Teamwork](https://img.shields.io/badge/Teamwork-A82A3D?style=flat-square)
+
+</td>
+</tr>
+<tr>
 <td valign="top"><b>🔧 Tools</b></td>
 <td>
 
@@ -247,23 +255,35 @@ Built two Unity games for the first edition of Egypt's national creativity and i
 <tr>
 <td width="34%" valign="top">
 
-**🎓 B.Sc. Computer Science & Engineering**
-New Mansoura University · 2021 – 2025
-Software Engineering track, taught fully in English
+**🎓 B.Sc. Computer Science & Engineering**<br/>
+New Mansoura University · 2021 – 2025<br/>
+Software Engineering track, taught fully in English<br/>
+Field Training 1: AI & Entertainment (Fall 2022)<br/>
+Field Training 2: Social Media Marketing, ITI Mansoura (Summer 2025)
 
 </td>
 <td width="33%" valign="top">
 
-**🌍 Languages**
-🇪🇬 Arabic — native language
-🇬🇧 English — C1 / B2
+**🌍 Languages**<br/>
+🇪🇬 Arabic — native language<br/>
+🇬🇧 English — C1 / B2<br/>
 🇫🇷 French — A1
 
 </td>
 <td width="33%" valign="top">
 
-**🤝 Soft Skills**
-Problem solving · Attention to detail · Adaptability · Project management · Teamwork & leadership
+**🤝 Soft Skills**<br/>
+Problem solving · Attention to detail · Adaptability · Project management · Teamwork · Mentoring students · Presenting · Storytelling & script writing · Reliable task planning
+
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top">
+
+**🌱 Volunteering** · Faculty of Computer Science and Engineering, New Mansoura University · `Nov 2021 – Aug 2026`<br/>
+**Innovators club & student union** (elected team member): helped at orientation days for new students · managed events from inside the team, deciding who speaks and in what order · wrote scripts and speeches for the faculty club and the student union · wrote event regulations and reports<br/>
+**Student advisor:** helped younger students choose their track in the Computer Science programme · guided students interested in game development on how to start<br/>
+**School Cultural Specialist:** helped with school visits, school trips and reading sessions
 
 </td>
 </tr>
