@@ -28,12 +28,12 @@ Software Engineer and game developer (B.Sc. in Computer Science) and founder of 
 <tr>
 <th width="50%" align="left">
 
-![Unreal Engine 5](https://img.shields.io/badge/UNREAL_ENGINE_5-D9546A?style=for-the-badge&logo=unrealengine&logoColor=white)
+**Unreal Engine 5**
 
 </th>
 <th width="50%" align="left">
 
-![Unity](https://img.shields.io/badge/UNITY-D9546A?style=for-the-badge&logo=unity&logoColor=white)
+**Unity**
 
 </th>
 </tr>
@@ -74,43 +74,23 @@ Software Engineer and game developer (B.Sc. in Computer Science) and founder of 
 <table>
 <tr>
 <td width="190" valign="top"><b>💻 Programming Languages</b></td>
-<td>
-
-![C](https://img.shields.io/badge/C-D9546A?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-D9546A?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-D9546A?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-E8788A?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-E8788A?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-E8788A?style=for-the-badge&logo=mysql&logoColor=white)
-
-</td>
+<td>C · C++ · C# · Python · Java · SQL</td>
 </tr>
 <tr>
 <td valign="top"><b>🎮 Engines & Frameworks</b></td>
-<td>
-
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-D9546A?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-D9546A?style=for-the-badge&logo=unity&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-E8788A?style=for-the-badge&logo=.net&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-E8788A?style=for-the-badge&logo=.net&logoColor=white) ![MAUI](https://img.shields.io/badge/MAUI-E8788A?style=for-the-badge&logo=.net&logoColor=white)
-
-</td>
+<td>Unreal Engine 5 · Unity · .NET · ASP.NET · MAUI</td>
 </tr>
 <tr>
 <td valign="top"><b>🧰 Unreal Systems</b></td>
-<td>
-
-![GAS](https://img.shields.io/badge/Gameplay_Ability_System_%28GAS%29-D4912A?style=flat-square) ![Behavior Trees](https://img.shields.io/badge/Behavior_Trees_%28C%2B%2B_%26_Blueprint%29-D9546A?style=flat-square) ![Motion Matching](https://img.shields.io/badge/Motion_Matching_%28GASP%29-D9546A?style=flat-square) ![Control Rig](https://img.shields.io/badge/Control_Rig-E8788A?style=flat-square) ![MetaHuman](https://img.shields.io/badge/MetaHuman-E8788A?style=flat-square) ![Animation Sequencer](https://img.shields.io/badge/Animation_Sequencer-E8788A?style=flat-square) ![UMG](https://img.shields.io/badge/UMG_%28C%2B%2B_%26_Blueprint%29-E8788A?style=flat-square) ![Data Assets](https://img.shields.io/badge/Data_Assets-E8788A?style=flat-square)
-
-</td>
+<td>Gameplay Ability System (GAS) · Behavior Trees (C++ & Blueprint) · Motion Matching (GASP) · Control Rig · MetaHuman · Animation Sequencer · UMG (C++ & Blueprint) · Data Assets</td>
 </tr>
 <tr>
 <td valign="top"><b>🧩 Core Concepts</b></td>
-<td>
-
-![Event-Driven](https://img.shields.io/badge/Event--Driven_%28Zero--Tick%29_Design-D4912A?style=flat-square) ![Data-Driven](https://img.shields.io/badge/Data--Driven_Design-D4912A?style=flat-square) ![Pooling](https://img.shields.io/badge/Object_%26_Memory_Pooling-D9546A?style=flat-square) ![Asset Streaming](https://img.shields.io/badge/Asset_Streaming-D9546A?style=flat-square) ![Multithreading](https://img.shields.io/badge/Multithreading-E8788A?style=flat-square) ![Data-Oriented](https://img.shields.io/badge/Data--Oriented_Design-E8788A?style=flat-square) ![OOP](https://img.shields.io/badge/OOP_%26_Design_Patterns-E8788A?style=flat-square) ![Network Prediction](https://img.shields.io/badge/Network_Prediction-E8788A?style=flat-square)
-
-</td>
+<td>Event-Driven (Zero-Tick) Design · Data-Driven Design · Object & Memory Pooling · Asset Streaming · Multithreading · Data-Oriented Design · OOP & Design Patterns · Network Prediction</td>
 </tr>
 <tr>
 <td valign="top"><b>🔧 Tools</b></td>
-<td>
-
-![Git](https://img.shields.io/badge/Git-D9546A?style=flat-square&logo=git&logoColor=white) ![Agile](https://img.shields.io/badge/Agile_%2F_Scrum-E8788A?style=flat-square) ![Docs](https://img.shields.io/badge/Technical_Documentation-E8788A?style=flat-square)
-
-</td>
+<td>Git · Agile / Scrum · Technical Documentation</td>
 </tr>
 <tr>
 <td valign="top"><b>📣 Soft Skills</b></td>
