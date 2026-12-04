@@ -1,92 +1,82 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1A2B,50:C8283F,100:7A0F22&height=150&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9546A,50:E8788A,100:C9475F&height=150&section=header" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=44&letterSpacing=2px&duration=1800&pause=1000&repeat=false&color=C8283F&center=true&vCenter=true&width=900&height=70&lines=Kareem+Eltablawy" width="100%" alt="Kareem Eltablawy"/>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=44&letterSpacing=2px&duration=1800&pause=1000&repeat=false&color=E0566B&center=true&vCenter=true&width=900&height=70&lines=Kareem+Eltablawy" width="100%" alt="Kareem Eltablawy"/>
 
-<a href="https://github.com/Kareem-Eltablawy"><img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=600&size=20&pause=1500&color=C8283F&center=true&vCenter=true&width=900&height=40&lines=Software+Engineer+%7C+Unreal+Engine+%26+Unity+Game+Developer;UE5+C%2B%2B+%C2%B7+Unity+C%23+%C2%B7+Gameplay+%26+AI+%C2%B7+Animation+%C2%B7+Performance;Event-driven+%C2%B7+Data-driven+%C2%B7+Zero-Tick+architecture;Building+Project+Moon+%E2%80%94+an+open-world+fantasy+action+game" alt="Typing SVG"/></a>
+<a href="https://github.com/Kareem-Eltablawy"><img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=600&size=20&pause=1500&color=E0566B&center=true&vCenter=true&width=900&height=40&lines=Software+Engineer+%7C+Unreal+Engine+%26+Unity+Game+Developer" alt="Software Engineer | Unreal Engine & Unity Game Developer"/></a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B1A2B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareem-e-67a538272/)
-[![Email](https://img.shields.io/badge/Email-A82A3D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kareem.rafat.eltablawy@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-8B1A2B?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201557779691)
-[![itch.io](https://img.shields.io/badge/itch.io-A82A3D?style=for-the-badge&logo=itchdotio&logoColor=white)](https://emerald-space.itch.io/red-dunes-market)
-[![GitHub](https://img.shields.io/badge/GitHub-8B1A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kareem-Eltablawy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D9546A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareem-e-67a538272/)
+[![Email](https://img.shields.io/badge/Email-E8788A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kareem.rafat.eltablawy@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-D9546A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201557779691)
+[![itch.io](https://img.shields.io/badge/itch.io-E8788A?style=for-the-badge&logo=itchdotio&logoColor=white)](https://emerald-space.itch.io/red-dunes-market)
+[![GitHub](https://img.shields.io/badge/GitHub-D9546A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kareem-Eltablawy)
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=OVERVIEW" width="100%" alt="Overview"/>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=D9546A&center=true&vCenter=true&width=1000&height=54&lines=PROFESSIONAL+SUMMARY" width="100%" alt="Professional Summary"/>
 
-💫 I am a systems-oriented game and software engineer specializing in **C/C++, Unreal Engine 5, Unity (C#)** and **.NET**, with a strong focus on performance, clean architecture, and scalable gameplay systems. Founder of **Strawberries Studios**, currently developing **Project Moon**, an open-world fantasy action game in Unreal Engine 5 C++.
+Software Engineer and game developer (B.Sc. in Computer Science) and founder of Strawberries Studios. I work mainly in Unreal Engine and Unity, building event-driven, data-driven C++ systems: object pooling, prebaked schedules and scenarios for NPCs, and callback-based gameplay flow without per-frame polling. I focus on runtime performance in both engines and integrate C++ with Blueprints and UMG where designers need it. I also use Python for automation, including Unreal Engine editor tooling, and for data science, and I have experience with ASP.NET and social media marketing.
 
-My work centers on **event-driven, data-driven systems**: pooling, pre-baked schedules and scenarios, and lightweight runtime selection from Data Assets, so NPC behavior and combat feel fluid with minimal CPU cost. I build robust core mechanics, AI NPC behaviors and optimized systems, translating complex technical requirements into maintainable, production-ready solutions.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E8788A,50:D9546A,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-🎮 Released **11 games** and **13 prototypes** on PC and mobile &nbsp;·&nbsp; 🌹 Aiming for **senior engine and gameplay engineering**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8283F,50:8B1A2B,100:F4C752&height=3&section=header" width="100%" alt=""/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=TECHNICAL+ARCHITECTURE" width="100%" alt="Technical Architecture"/>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=D9546A&center=true&vCenter=true&width=1000&height=54&lines=SKILLS" width="100%" alt="Skills"/>
 
 <table>
 <tr>
 <th width="50%" align="left">
 
-![Unreal Engine 5](https://img.shields.io/badge/UNREAL_ENGINE_5-Native_C%2B%2B_Systems-8B1A2B?style=for-the-badge&logo=unrealengine&logoColor=white&labelColor=A82A3D)
+![Unreal Engine 5](https://img.shields.io/badge/UNREAL_ENGINE_5-D9546A?style=for-the-badge&logo=unrealengine&logoColor=white)
 
 </th>
 <th width="50%" align="left">
 
-![Unity](https://img.shields.io/badge/UNITY-C%23_Systems_Architecture-8B1A2B?style=for-the-badge&logo=unity&logoColor=white&labelColor=A82A3D)
+![Unity](https://img.shields.io/badge/UNITY-D9546A?style=for-the-badge&logo=unity&logoColor=white)
 
 </th>
 </tr>
 <tr>
 <td valign="top">
 
-⚔️ **AI & combat** — enemy, companion and NPC AI written entirely in C++ (no Behavior Trees): attacks, dodging, defending and hit reactions.
+⚔️ **AI & combat:** Enemy, companion and NPC AI written entirely in C++ on a custom state-based brain, with attacks, dodging, defending and hit reactions. It is driven by emotions and external effects, with all tuning in Data Assets.
 
-🎞️ **Animation** — custom C++ animation systems with smooth transitions that don't pop on interrupts, and stable performance with many characters on screen.
+🎞️ **Animation:** Custom C++ animation system with smooth blends between states and Motion Matching, with animation values stored in Data Assets.
 
-🌗 **Living world** — day/night cycle and NPC daily routines (sleep, meals, idle) driven by in-game time. NPC daily-life system with **zero Tick functions**, every detail set in Data Assets.
+🌗 **Living world:** Day/night cycle and NPC daily routines that follow in-game time. Schedules are baked into Data Assets ahead of time, so at runtime the NPC only selects the best decision for its scheduled slot, using the mover. External effects can change a whole hour, and if the NPC is still active afterwards, it chooses its next action when the next hour begins.
 
-🧑‍🤝‍🧑 **Companions** — player-led companion team with commands and roster limits.
+🧑‍🤝‍🧑 **Companions:** Player-led companion squad where you command soldiers and use special weapons.
 
-🗂️ **Data-driven design** — designers tune values in Data Assets without changing code. Pooling, pre-baked schedules and scenarios, and lightweight runtime selection keep NPC behavior fluid at minimal CPU cost.
+🗂️ **Data-driven design:** Values live in Data Assets, giving designers strong control and customization, and I use Python scripts to assign thousands of assets in seconds, which saves a lot of time.
 
-⚡ **Performance** — event-driven logic, distance-based AI and animation LOD, compact data layouts for hot paths.
+♻️ **Pooling:** Physics, collision and visibility are actively enabled and disabled per actor type based on the player's position, using custom polygon overlap zones.
 
-🏛️ **Ownership** — core systems in native C++, Blueprints only for designer-facing configuration.
+⚡ **Performance:** Only NPCs near the player run full behavior, and distant ones are not animated. Everything runs on event callbacks, with prebaked Data Assets and a prebaked scenario super matcher, so the logic is also decided at compile time from that data.
 
 </td>
 <td valign="top">
 
-🧠 **AI** — behavior trees, FSMs and utility AI written from scratch in C# for strategy, simulation and open-world projects. Red Dunes Market runs on a single scalable FSM with crowd and NPC systems.
+🧠 **AI:** behavior trees, FSMs and utility AI fully event-driven in C#.
 
-🗂️ **Data-driven design** — ScriptableObjects as the source of truth, fed by JSON from ASP.NET and REST backends. Data pipelines let server data update game content without code changes or rebuilds.
+🗂️ **Data-driven design:** ScriptableObjects as the source of truth, fed by JSON from ASP.NET and a REST backend if needed.
 
-📡 **Event-driven** — Update used only for animation, physics and input; everything else runs on events.
+📡 **Event-driven:** Update used only for animation, physics and input, with everything else on events.
 
-⚡ **Performance** — world streaming, object pooling, AI LOD, and ECS / Jobs / Burst for CPU-heavy simulation, built for open environments and mobile.
+♻️ **Pooling:** No Destroy calls on any GameObject. Everything is stored in a pool dictionary to deactivate and reactivate everything based on the stream of the game.
 
-🚀 **Shipped** — 11 playable games and 13 prototypes on PC and mobile, plus two Unity games for the Digitopia national competition 2025.
-
-🎬 **Content pipeline** — AI-generated models optimized and integrated in Unity, plus basic cinematics.
+⚡ **Performance:** world streaming, object pooling, AI LOD, and familiarity with DOTS.
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8283F,50:8B1A2B,100:F4C752&height=3&section=header" width="100%" alt=""/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=SKILLS" width="100%" alt="Skills"/>
-
 <table>
 <tr>
-<td width="190" valign="top"><b>💻 Languages</b></td>
+<td width="190" valign="top"><b>💻 Programming Languages</b></td>
 <td>
 
-![C](https://img.shields.io/badge/C-8B1A2B?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-8B1A2B?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-8B1A2B?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-A82A3D?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-A82A3D?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-A82A3D?style=for-the-badge&logo=mysql&logoColor=white)
+![C](https://img.shields.io/badge/C-D9546A?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-D9546A?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-D9546A?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-E8788A?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-E8788A?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-E8788A?style=for-the-badge&logo=mysql&logoColor=white)
 
 </td>
 </tr>
@@ -94,55 +84,23 @@ My work centers on **event-driven, data-driven systems**: pooling, pre-baked sch
 <td valign="top"><b>🎮 Engines & Frameworks</b></td>
 <td>
 
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-8B1A2B?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-8B1A2B?style=for-the-badge&logo=unity&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-A82A3D?style=for-the-badge&logo=.net&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-A82A3D?style=for-the-badge&logo=.net&logoColor=white) ![MAUI](https://img.shields.io/badge/MAUI-A82A3D?style=for-the-badge&logo=.net&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-A82A3D?style=for-the-badge&logo=blender&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-D9546A?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-D9546A?style=for-the-badge&logo=unity&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-E8788A?style=for-the-badge&logo=.net&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-E8788A?style=for-the-badge&logo=.net&logoColor=white) ![MAUI](https://img.shields.io/badge/MAUI-E8788A?style=for-the-badge&logo=.net&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td valign="top"><b>🧠 Gameplay & AI</b></td>
+<td valign="top"><b>🧰 Unreal Systems</b></td>
 <td>
 
-![Behavior Trees](https://img.shields.io/badge/Behavior_Trees-D4912A?style=flat-square) ![FSM](https://img.shields.io/badge/Finite_State_Machines-D4912A?style=flat-square) ![GOAP](https://img.shields.io/badge/GOAP-D4912A?style=flat-square) ![Utility AI](https://img.shields.io/badge/Utility_AI-D4912A?style=flat-square) ![Event-Driven](https://img.shields.io/badge/Event--Driven_Systems-8B1A2B?style=flat-square) ![Data-Driven NPC](https://img.shields.io/badge/Data--Driven_NPC_Pipelines-8B1A2B?style=flat-square) ![Parallel FSM](https://img.shields.io/badge/Parallel_State_Machines-8B1A2B?style=flat-square) ![Zero-Tick Brain](https://img.shields.io/badge/Zero--Tick_Brain_Architecture-8B1A2B?style=flat-square)
+![GAS](https://img.shields.io/badge/Gameplay_Ability_System_%28GAS%29-D4912A?style=flat-square) ![Behavior Trees](https://img.shields.io/badge/Behavior_Trees_%28C%2B%2B_%26_Blueprint%29-D9546A?style=flat-square) ![Motion Matching](https://img.shields.io/badge/Motion_Matching_%28GASP%29-D9546A?style=flat-square) ![Control Rig](https://img.shields.io/badge/Control_Rig-E8788A?style=flat-square) ![MetaHuman](https://img.shields.io/badge/MetaHuman-E8788A?style=flat-square) ![Animation Sequencer](https://img.shields.io/badge/Animation_Sequencer-E8788A?style=flat-square) ![UMG](https://img.shields.io/badge/UMG_%28C%2B%2B_%26_Blueprint%29-E8788A?style=flat-square) ![Data Assets](https://img.shields.io/badge/Data_Assets-E8788A?style=flat-square)
 
 </td>
 </tr>
 <tr>
-<td valign="top"><b>🎞️ Animation Systems</b></td>
+<td valign="top"><b>🧩 Core Concepts</b></td>
 <td>
 
-![FAnimInstanceProxy](https://img.shields.io/badge/FAnimInstanceProxy-D4912A?style=flat-square) ![Mode A/B/C](https://img.shields.io/badge/Mode_A%2FB%2FC_Blend_Architecture-8B1A2B?style=flat-square) ![Snapshot Blending](https://img.shields.io/badge/Snapshot_Blending-8B1A2B?style=flat-square) ![Motion Matching](https://img.shields.io/badge/Motion_Matching_%28GASP_C%2B%2B%29-8B1A2B?style=flat-square) ![Upper/Lower](https://img.shields.io/badge/Upper%2FLower_Body_Concurrent_Layers-8B1A2B?style=flat-square) ![MetaHuman](https://img.shields.io/badge/MetaHuman_Face_Pipeline-A82A3D?style=flat-square) ![ControlRig](https://img.shields.io/badge/ControlRig-A82A3D?style=flat-square) ![RigLogic](https://img.shields.io/badge/RigLogic-A82A3D?style=flat-square) ![Face Control Board](https://img.shields.io/badge/Face_Control_Board-A82A3D?style=flat-square) ![Proxy Anim Instances](https://img.shields.io/badge/Proxy_Anim_Instances-A82A3D?style=flat-square) ![Sequencer](https://img.shields.io/badge/Animation_Sequencer-A82A3D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td valign="top"><b>⚡ Performance & Systems</b></td>
-<td>
-
-![Actor Pooling](https://img.shields.io/badge/Actor_Pooling-D4912A?style=flat-square) ![Overlap Volumes](https://img.shields.io/badge/Overlap--Based_Activation_Volumes-8B1A2B?style=flat-square) ![Zero-Tick](https://img.shields.io/badge/Zero--Tick_Architecture-8B1A2B?style=flat-square) ![Projectile Pools](https://img.shields.io/badge/Timer--Driven_Projectile_Pools-8B1A2B?style=flat-square) ![Multithreading](https://img.shields.io/badge/Multithreading-A82A3D?style=flat-square) ![Memory Pooling](https://img.shields.io/badge/Memory_Pooling-A82A3D?style=flat-square) ![Asset Streaming](https://img.shields.io/badge/Asset_Streaming-A82A3D?style=flat-square) ![DOD](https://img.shields.io/badge/Data--Oriented_Design-A82A3D?style=flat-square) ![Curve Movement](https://img.shields.io/badge/Curve--Driven_Character_Movement-A82A3D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td valign="top"><b>🏛️ Architecture</b></td>
-<td>
-
-![UPrimaryDataAsset](https://img.shields.io/badge/UPrimaryDataAsset_Hierarchies-D4912A?style=flat-square) ![OOP](https://img.shields.io/badge/OOP_%26_Design_Patterns-8B1A2B?style=flat-square) ![UPROPERTY](https://img.shields.io/badge/UPROPERTY_GC_Contracts-8B1A2B?style=flat-square) ![TObjectPtr](https://img.shields.io/badge/TObjectPtr_Ownership-8B1A2B?style=flat-square) ![TWeakObjectPtr](https://img.shields.io/badge/TWeakObjectPtr_Cross--Actor_Safety-8B1A2B?style=flat-square) ![AC Brain](https://img.shields.io/badge/AC--as--Brain_%2F_Proxy--as--Reader-A82A3D?style=flat-square) ![Inheritance](https://img.shields.io/badge/Inheritance--Driven_NPC_Scalability-A82A3D?style=flat-square) ![Network Prediction](https://img.shields.io/badge/Network_Prediction_%28FSavedMove__Character%29-A82A3D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td valign="top"><b>🧩 Unity Data & Backend</b></td>
-<td>
-
-![ScriptableObjects](https://img.shields.io/badge/ScriptableObjects-8B1A2B?style=flat-square&logo=unity&logoColor=white) ![ECS](https://img.shields.io/badge/ECS-A82A3D?style=flat-square) ![Jobs](https://img.shields.io/badge/Jobs-A82A3D?style=flat-square) ![Burst](https://img.shields.io/badge/Burst-A82A3D?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-A82A3D?style=flat-square) ![REST](https://img.shields.io/badge/REST-A82A3D?style=flat-square) ![World Streaming](https://img.shields.io/badge/World_Streaming-A82A3D?style=flat-square) ![AI LOD](https://img.shields.io/badge/AI_LOD-A82A3D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td valign="top"><b>📣 Soft Skills & Communication</b></td>
-<td>
-
-![Social Media Marketing](https://img.shields.io/badge/Social_Media_Marketing-D4912A?style=flat-square) ![Mentoring Students](https://img.shields.io/badge/Mentoring_Students-D4912A?style=flat-square) ![Presenting](https://img.shields.io/badge/Presenting-D4912A?style=flat-square) ![Storytelling](https://img.shields.io/badge/Storytelling_%26_Script_Writing-8B1A2B?style=flat-square) ![Speech Writing](https://img.shields.io/badge/Speech_Writing-8B1A2B?style=flat-square) ![Event Management](https://img.shields.io/badge/Event_Management-8B1A2B?style=flat-square) ![Event Regulations](https://img.shields.io/badge/Event_Regulations-A82A3D?style=flat-square) ![Report Writing](https://img.shields.io/badge/Report_Writing-A82A3D?style=flat-square) ![Task Planning](https://img.shields.io/badge/Reliable_Task_Planning-A82A3D?style=flat-square) ![Teamwork](https://img.shields.io/badge/Teamwork-A82A3D?style=flat-square)
+![Event-Driven](https://img.shields.io/badge/Event--Driven_%28Zero--Tick%29_Design-D4912A?style=flat-square) ![Data-Driven](https://img.shields.io/badge/Data--Driven_Design-D4912A?style=flat-square) ![Pooling](https://img.shields.io/badge/Object_%26_Memory_Pooling-D9546A?style=flat-square) ![Asset Streaming](https://img.shields.io/badge/Asset_Streaming-D9546A?style=flat-square) ![Multithreading](https://img.shields.io/badge/Multithreading-E8788A?style=flat-square) ![Data-Oriented](https://img.shields.io/badge/Data--Oriented_Design-E8788A?style=flat-square) ![OOP](https://img.shields.io/badge/OOP_%26_Design_Patterns-E8788A?style=flat-square) ![Network Prediction](https://img.shields.io/badge/Network_Prediction-E8788A?style=flat-square)
 
 </td>
 </tr>
@@ -150,153 +108,70 @@ My work centers on **event-driven, data-driven systems**: pooling, pre-baked sch
 <td valign="top"><b>🔧 Tools</b></td>
 <td>
 
-![Git](https://img.shields.io/badge/Git-8B1A2B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-8B1A2B?style=flat-square&logo=github&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-A82A3D?style=flat-square&logo=cmake&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-A82A3D?style=flat-square&logo=mysql&logoColor=white) ![Agile](https://img.shields.io/badge/Agile_%2F_Scrum-A82A3D?style=flat-square) ![Docs](https://img.shields.io/badge/Technical_Documentation-A82A3D?style=flat-square)
+![Git](https://img.shields.io/badge/Git-D9546A?style=flat-square&logo=git&logoColor=white) ![Agile](https://img.shields.io/badge/Agile_%2F_Scrum-E8788A?style=flat-square) ![Docs](https://img.shields.io/badge/Technical_Documentation-E8788A?style=flat-square)
 
 </td>
+</tr>
+<tr>
+<td valign="top"><b>📣 Soft Skills</b></td>
+<td>Mentoring students · Presenting · Report and technical writing · Storytelling and script writing · Task planning · Event management</td>
+</tr>
+<tr>
+<td valign="top"><b>📈 Marketing</b></td>
+<td>Social media marketing and management</td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8283F,50:8B1A2B,100:F4C752&height=3&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E8788A,50:D9546A,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=PROJECTS" width="100%" alt="Projects"/>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=D9546A&center=true&vCenter=true&width=1000&height=54&lines=WORK+EXPERIENCE" width="100%" alt="Work Experience"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Strawberries · `Aug 2025 - Present` · Founder & Unreal Engine Developer
+- Leading the studio and the development of Project Moon, an open-world fantasy action and management game.
+- Responsible for architecture, gameplay, AI, animation, optimization and tooling.
+- Reached an MVP with multiple enemy types and game mechanics.
+- Building core systems in C++, with Blueprints for designer-facing configuration.
+- Created AI-generated models cleaned up and optimized in Blender, then integrated into UE5.
 
-### 🌙 Project Moon
-`01 Feb 2026 – Present · In development`
+### Emerald Space · `Nov 2023 - Present` · Unity Developer
+- Built AI systems from scratch in C# (behavior trees, utility AI, FSMs) for strategy, simulation and open-world projects.
+- Released 11 playable games and 13 prototypes on PC and mobile.
+- Built a data pipeline and event-driven callbacks.
+- Built world streaming and object pooling for open environments, cutting load on mobile devices.
+- Optimized and integrated AI-generated models in Unity. Set up basic cinematics.
 
-Open-world fantasy action game with multiple enemy types, companions and a MetaHuman player character. Enemy, companion and NPC AI plus custom animation systems are written entirely in C++. Day/night cycle with NPC daily routines, a player-led companion team, and Data Assets designers can tune without touching code.
+### Axiosys Studios · `Jul 2025 - Dec 2025` · Unreal Engine Developer, Shared Revenue
+- Built the core game-state system in C++ (gameplay, pause, menu and blocked states).
+- Implemented crafting and foundational gameplay mechanics, with Blueprint kept to designer configuration.
 
-![UE5 C++](https://img.shields.io/badge/UE5_C%2B%2B-8B1A2B?style=flat-square&logo=unrealengine&logoColor=white) ![Open World](https://img.shields.io/badge/Open_World-A82A3D?style=flat-square) ![MetaHuman](https://img.shields.io/badge/MetaHuman-A82A3D?style=flat-square) ![Data Assets](https://img.shields.io/badge/Data_Assets-A82A3D?style=flat-square)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E8788A,50:D9546A,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-🔗 [Project link](https://lnkd.in/p/ekNyzEw3)
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=D9546A&center=true&vCenter=true&width=1000&height=54&lines=NOTABLE+PROJECTS" width="100%" alt="Notable Projects"/>
 
-</td>
-<td width="50%" valign="top">
+- **SunShine:** graduation project of four indie Unity games and a game store website (A+ grade, certificate awards). ([GitHub](https://github.com/Kareem-Eltablawy/graduation-project-2025))
+- **Red Dunes:** Unity market-management simulator game with the ability to purchase groceries and prepare pastries and hire whole shopkeeper AI robots with growth for business and expansion for the market. ([Play on itch.io](https://emerald-space.itch.io/red-dunes-market))
+- **An Gèadh:** UE5 game built for NASA Space Apps. You play an agent investigating a mystery on Mars in the 2100s, with NPCs that follow realistic daily schedules. ([Demo video](https://www.youtube.com/watch?v=i_OfspyGY0I), [Project files](https://drive.google.com/drive/folders/1I6rItRXj6WNn_TH0dCnVu0_p1QF1JZYo))
+- **Gather Plants:** Unity hyper-casual mobile runner game where you grow a runners’ team. ([Play on itch.io](https://emerald-space.itch.io/gather-plants))
+- **Floral Essence:** Unity sensory-driven enemy AI and allied NPC combat, with quest-based gameplay and growth for a potion-crafting shop. ([Play on itch.io](https://emerald-space.itch.io/floral-essence))
+- **Project Moon** (in development): an open-world fantasy action game in UE5, with the ability to command fighters similar to the iconic Freedom Fighters game but in the medieval ages, with NPCs that look so real, have emotions and feedback with the environment, all because of the content in Data Assets and the smart architecture of the software, with extra features and mechanics adding more joy and direction to the game. ([LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7499646756050112512/))
 
-### 🪐 An Gèadh – The Great Origin
-`15 Nov 2026 · NASA Hackathon · Team of 3`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E8788A,50:D9546A,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
-3D sci-fi mystery set on Mars: an agent recovers oil from the abandoned NASA machine Viking 1 and finds one old woman left, an NPC with a full daily routine and moods driven by hormones, emotions and weather. UE5 mostly in C++, Python automation for Data Assets and map generation, fully event-driven with **no Tick**.
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=D9546A&center=true&vCenter=true&width=1000&height=54&lines=EDUCATION+%C2%B7+LANGUAGES" width="100%" alt="Education and Languages"/>
 
-![UE5 C++](https://img.shields.io/badge/UE5_C%2B%2B-8B1A2B?style=flat-square&logo=unrealengine&logoColor=white) ![Python](https://img.shields.io/badge/Python_Automation-A82A3D?style=flat-square&logo=python&logoColor=white) ![No Tick](https://img.shields.io/badge/Event--Driven_%C2%B7_No_Tick-A82A3D?style=flat-square)
+**🎓 B.Sc. in Computer Science & Engineering** (Software Engineering program), New Mansoura University, 2021 – 2025
+- Taught in English. Graduation project: SunShine, four Unity games and a game store website (A+), supervised by Assoc. Prof. Omar Elzeki.
+- Relevant coursework: Graduation Project I–II · Computer Architecture & Organization · Security of Information Systems · Advanced Software Engineering · Discrete Mathematics · Probability & Statistics · Machine Learning · Big Data Analytics
+- Training: AI & Entertainment (2022) · Social Media Marketing, ITI Mansoura (2025)
 
-📦 [Game project](https://drive.google.com/drive/folders/1I6rItRXj6WNn_TH0dCnVu0_p1QF1JZYo)
+**🌍 Languages:** Arabic (native) · English (advanced; school & B.Sc. taught in English) · French (basic)
 
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🏜️ Red Dunes Market
-`16 Nov 2024 – 06 Mar 2025 · Free on itch.io`
-
-First-person 3D market-management game in a sci-fi colony near Mars. Order stock, fill shelves, hire robotic shopkeepers and expand while customers buy and demand changes. I built the gameplay plus the shop-staff and customer systems on a **single scalable FSM**, with crowd and NPC systems.
-
-![Unity](https://img.shields.io/badge/Unity-8B1A2B?style=flat-square&logo=unity&logoColor=white) ![FSM](https://img.shields.io/badge/Single_Scalable_FSM-A82A3D?style=flat-square) ![Crowd](https://img.shields.io/badge/Crowd_%26_NPC_Systems-A82A3D?style=flat-square)
-
-🕹️ [Play on itch.io](https://emerald-space.itch.io/red-dunes-market)
-
-</td>
-<td valign="top">
-
-### ☀️ SunShine — Graduation Project
-`A+ grade · certificate awards`
-
-Four indie games and a game-store website. Presented and defended before a panel of 2 deans and 2 professors from Egyptian universities (Mansoura, New Mansoura, Tanta, Benha).
-
-![4 Indie Games](https://img.shields.io/badge/4_Indie_Games-8B1A2B?style=flat-square) ![Game Store](https://img.shields.io/badge/Game_Store_Website-A82A3D?style=flat-square)
-
-📄 [Documentation (PDF)](https://github.com/Kareem-Eltablawy/graduation-project-2025/blob/main/Sunshine_Graduation_Projects_documentation.pdf)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🌸 Floral Essence
-
-Sensory-driven enemy AI and allied NPC combat, with distance-based AI and animation scaling.
-
-![Sensory AI](https://img.shields.io/badge/Sensory_AI-8B1A2B?style=flat-square) ![Allied NPC Combat](https://img.shields.io/badge/Allied_NPC_Combat-A82A3D?style=flat-square) ![LOD](https://img.shields.io/badge/AI_%26_Animation_Scaling-A82A3D?style=flat-square)
-
-</td>
-<td valign="top">
-
-### 🌱 Gather The Plants
-
-Casual mobile runner with coins, sound effects and a settings menu.
-
-![Mobile](https://img.shields.io/badge/Mobile-8B1A2B?style=flat-square) ![Casual Runner](https://img.shields.io/badge/Casual_Runner-A82A3D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏆 Digitopia National Competition 2025 — Games & Digital Arts
-`Egyptian Ministry of Communications and Information Technology · 08/2025`
-
-Built two Unity games for the first edition of Egypt's national creativity and innovation competition. Received a certificate of appreciation for active participation in the technology solutions stage and a certificate for completing the second stage.
-
-🕹️ [c-squad8.itch.io](https://c-squad8.itch.io/) &nbsp;·&nbsp; 💻 [GitHub: Digitopia](https://github.com/Kareem-Eltablawy/Digitopia)
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8283F,50:8B1A2B,100:F4C752&height=3&section=header" width="100%" alt=""/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=EDUCATION+%C2%B7+LANGUAGES+%C2%B7+SOFT+SKILLS" width="100%" alt="Education, Languages, Soft Skills"/>
-
-<table>
-<tr>
-<td width="34%" valign="top">
-
-**🎓 B.Sc. Computer Science & Engineering**<br/>
-New Mansoura University · 2021 – 2025<br/>
-Software Engineering track, taught fully in English<br/>
-Field Training 1: AI & Entertainment (Fall 2022)<br/>
-Field Training 2: Social Media Marketing, ITI Mansoura (Summer 2025)
-
-</td>
-<td width="33%" valign="top">
-
-**🌍 Languages**<br/>
-🇪🇬 Arabic — native language<br/>
-🇬🇧 English — C1 / B2<br/>
-🇫🇷 French — A1
-
-</td>
-<td width="33%" valign="top">
-
-**🤝 Soft Skills**<br/>
-Problem solving · Attention to detail · Adaptability · Project management · Teamwork · Mentoring students · Presenting · Storytelling & script writing · Reliable task planning
-
-</td>
-</tr>
-<tr>
-<td colspan="3" valign="top">
-
-**🌱 Volunteering** · Faculty of Computer Science and Engineering, New Mansoura University · `Nov 2021 – Aug 2026`<br/>
-**Innovators club & student union** (elected team member): helped at orientation days for new students · managed events from inside the team, deciding who speaks and in what order · wrote scripts and speeches for the faculty club and the student union · wrote event regulations and reports<br/>
-**Student advisor:** helped younger students choose their track in the Computer Science programme · guided students interested in game development on how to start<br/>
-**School Cultural Specialist:** helped with school visits, school trips and reading sessions
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8283F,50:8B1A2B,100:F4C752&height=3&section=header" width="100%" alt=""/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=24&letterSpacing=4px&duration=1500&pause=1000&repeat=false&color=FFFFFF&background=8B1A2B&center=true&vCenter=true&width=1000&height=54&lines=GITHUB+STATS" width="100%" alt="GitHub Stats"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E8788A,50:D9546A,100:F4C752&height=3&section=header" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Kareem-Eltablawy&hide_border=false&background=8B1A2B&border=C8283F&ring=FFFFFF&fire=FFE0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFF3D6&sideLabels=FFFFFF&dates=FFF3D6" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=Kareem-Eltablawy&hide_border=false&background=D9546A&border=E8788A&ring=FFFFFF&fire=FFE0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFF3D6&sideLabels=FFFFFF&dates=FFF3D6" alt="GitHub streak"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0F22,50:C8283F,100:8B1A2B&height=120&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9475F,50:E8788A,100:D9546A&height=120&section=footer" width="100%" alt=""/>
 
 </div>
